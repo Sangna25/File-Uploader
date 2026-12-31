@@ -1,43 +1,35 @@
+# CloudVault
 
-CloudVault is a full-stack cloud storage web application that lets users securely upload, organize, and manage files with authentication and folder support.
+A full-stack cloud storage web application for uploading, organizing and managing files and folders with authenticated access.
+
+[Live demo](https://file-uploader-khaki.vercel.app)
 
 ## Features
 
-- User registration and login (Passport.js sessions)
-- Protected routes for authenticated users
-- Upload files with Cloudinary
-- Create and manage folders
-- Rename and delete files and folders
-- Download uploaded files
-- Responsive React frontend
+- User registration and login with Passport.js sessions
+- Protected file and folder operations
+- Cloudinary-backed file uploads and downloads
+- Create, rename and delete folders; rename and delete files
+- Responsive React interface
 
-## Tech Stack
+## Tech stack
 
-- **Frontend:** React, React Router, CSS
-- **Backend:** Node.js, Express
-- **Database:** PostgreSQL + Prisma ORM
-- **Authentication:** Passport.js
-- **File Storage:** Cloudinary
-- **Uploads:** Multer
+| Layer | Technologies |
+|---|---|
+| Frontend | React, React Router, CSS |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL, Prisma |
+| Authentication | Passport.js, session-based authentication |
+| Storage and uploads | Cloudinary, Multer |
 
-## Project Structure
+## Project structure
 
-```text
-client/   # React frontend
-server/   # Express API
-```
+- `client/` — React application
+- `server/` — Express API and data-access layer
 
-## Setup
+## Run locally
 
-### Client
-
-```bash
-cd client
-npm install
-npm run dev
-```
-
-### Server
+Configure PostgreSQL, Cloudinary and session credentials in the server environment before starting it. Use the existing Prisma configuration and database schema. Start both applications in separate terminals:
 
 ```bash
 cd server
@@ -45,4 +37,12 @@ npm install
 npm run dev
 ```
 
-Create a `.env` file in the `server` folder with your PostgreSQL, Cloudinary, and session credentials before running the server.
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Open the Vite local URL in your browser.
+
+Created by [Sangna Patel](https://github.com/Sangna25).
